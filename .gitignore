@@ -1,0 +1,13 @@
+*.asv
+*.m~
+*.log
+*.tmp
+
+slprj/
+codegen/
+.matlab/
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,7 @@
+*.m text eol=lf
+*.fis text eol=lf
+*.md text eol=lf
+*.mat binary
+*.png binary
+*.jpg binary
+*.pdf binary
